@@ -1,6 +1,6 @@
 This page is under construction, there is more to come!
 
-# DNA Extraactor
+# DNA Extractor
 
 # DNA Combiner
 
